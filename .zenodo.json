@@ -1,0 +1,11 @@
+{
+  "title": "Who Trains Future Experts When AI Can Do Junior Work? Replication Materials",
+  "creators": [{"name": "Hwang, Soobin", "affiliation": "Bank of Korea"}],
+  "description": "Version R27 numerical replication package for the manuscript dated 24 December 2026. Contains Python and C++ source code, model inputs, archived solutions and output series, aggregate empirical comparison statistics, and reproducibility instructions. The exhibits-only driver verifies the archived results and rebuilds 39 LaTeX table fragments and 11 PDF graphics. The full numerical replay checks local numerical accuracy at stored equilibrium solutions, not global uniqueness. No employer microdata are required. MIT applies to the original replication software and associated author-written documentation only; third-party materials retain their original rights and terms, as documented in the archive. The research does not represent the official views of the Bank of Korea.",
+  "version": "R27",
+  "access_right": "open",
+  "upload_type": "software",
+  "license": "mit",
+  "language": "eng",
+  "keywords": ["artificial intelligence", "labor markets", "human capital", "technology adoption", "dynamic equilibrium", "replication"]
+}

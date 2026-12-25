@@ -22,3 +22,11 @@ python -B run_all.py --workers 2
 See the README within the archive for the faster scoped replay commands, the distinction between numerical replay and parameter searches, and the mapping between archived files and manuscript exhibits. The numerical replay checks local accuracy at archived solutions, not global equilibrium uniqueness. Public aggregate source references are documented in `evidence/SOURCES.md` and `supply25/inputs/README.md` inside the archive.
 
 The version is the final R27 replication package accompanying the revised manuscript dated 24 December 2026.
+
+## License and third-party materials
+
+The original replication software and its associated author-written documentation are licensed under the [MIT License](LICENSE). The archive also contains cited public aggregate statistics and empirical comparison inputs. The MIT License does not extend to third-party materials or rights in their underlying sources; those remain subject to their original terms. See the source documentation within the archive for attribution and links. The research does not represent the official views of the Bank of Korea.
+
+## Citation
+
+If you use the replication materials, please cite Soobin Hwang, *Who Trains Future Experts When AI Can Do Junior Work? Replication Materials*, version R27 (2026), using the version-specific archive DOI when available.

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the version-specific Zenodo archive."
+title: "Who Trains Future Experts When AI Can Do Junior Work? Replication Materials"
+type: software
+authors:
+  - family-names: Hwang
+    given-names: Soobin
+    affiliation: Bank of Korea
+version: R27
+date-released: 2026-12-26
+repository-code: "https://github.com/soobinish/hiring-future-experts-replication"
+license: MIT
