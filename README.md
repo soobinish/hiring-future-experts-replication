@@ -2,6 +2,8 @@
 
 Numerical replication archive for the R27 manuscript (24 December 2026), by Soobin Hwang.
 
+**Permanent R27 archive:** [https://doi.org/10.5281/zenodo.25645054](https://doi.org/10.5281/zenodo.25645054).
+
 ## Replication files
 
 Download [R27_Replication.zip](R27_Replication.zip), verify the archive against [SHA256SUMS.txt](SHA256SUMS.txt), and extract it to a writable directory. It contains the numerical source code, archived solutions, inputs, aggregate empirical comparison statistics, and detailed reproducibility instructions. No employer microdata are required.
@@ -29,4 +31,4 @@ The original replication software and its associated author-written documentatio
 
 ## Citation
 
-If you use the replication materials, please cite Soobin Hwang, *Who Trains Future Experts When AI Can Do Junior Work? Replication Materials*, version R27 (2026), using the version-specific archive DOI when available.
+If you use the replication materials, please cite Soobin Hwang, *Who Trains Future Experts When AI Can Do Junior Work? Replication Materials*, version R27 (2026), Zenodo. [https://doi.org/10.5281/zenodo.25645054](https://doi.org/10.5281/zenodo.25645054).
